@@ -1,0 +1,48 @@
+﻿@{
+    ViewData["Title"] = "Add Menu Item";
+}
+
+@model FoodOrdering.Models.MenuItems
+
+<div class="add-form">
+    <section style="background: #ffffff;
+        border: 1px solid #dde5e1;
+        border-radius: 12px;
+        padding: 1rem;">
+        <form asp-action="Add" method="post" class="task-form">
+            <div class="task-form-field">
+                <label asp-for="ItemId"></label>
+                <input asp-for="ItemId" class="form-control" placeholder="Enter item Id"" />
+            </div>
+
+            <div class="task-form-field">
+                <label asp-for="ShopId"></label>
+                <input asp-for="ShopId" class="form-control" placeholder="Enter shop Id" />
+            </div>
+
+            <div class="task-form-field">
+                <label asp-for="ItemName"></label>
+                <input asp-for="ItemName" class="form-control" placeholder="Enter item name" />
+            </div>
+
+            <div class="task-form-field">
+                <label asp-for="Ingredients"></label>
+                <input asp-for="Ingredients" class="form-control" placeholder="Enter ingredients" />
+            </div>
+
+            <div class="task-form-field">
+                <label asp-for="Price"></label>
+                <input asp-for="Price" class="form-control" placeholder="Enter price" />
+            </div>
+
+            <div class="task-form-actions">
+                <button class="primary-task-button" type="submit">Add Item</button>
+                <a class="secondary-task-link" asp-controller="Items" asp-action="Index">Cancel</a>
+            </div>
+        </form>
+    </section>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

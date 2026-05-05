@@ -1,0 +1,90 @@
+﻿@{
+    ViewData["Title"] = "Restaurant List";
+}
+
+@model List<FoodOrdering.Models.Restaurants>
+
+<div style="
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 20px;
+    background-color:#ffffff;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.05);
+    margin-bottom:20px;
+    ">
+
+    <table style="
+        width:100%;
+        border-collapse:collapse;
+        text-align:left;
+        font-size:14px;
+        ">
+
+        <thead style="
+            background-color:#f8f9fa;
+            color:#495057;
+            ">
+            <tr>
+                <th style="
+                    padding:12px;
+                    font-weight:600;
+                    border-bottom:2px solid #dee2e6;
+                    ">
+                        Shop ID
+                </th>
+
+                <th style="
+                    padding:12px;
+                    font-weight:600;
+                    border-bottom:2px solid #dee2e6;
+                    ">
+                    Shop Name 
+                </th>
+
+      
+                <th style="
+                    padding:12px;
+                    font-weight:600;
+                    border-bottom:2px solid #dee2e6;
+                    ">
+                   
+                        Address
+                 
+                </th>
+
+                <th style="
+                    padding:12px;
+                    font-weight:600;
+                    border-bottom:2px solid #dee2e6;
+                    ">
+                    
+                    Service
+                </th>
+
+                <th style="
+                    padding:12px;
+                    font-weight:600;
+                    border-bottom:2px solid #dee2e6;
+                    ">
+                    
+                    Cuisine
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var rest in Model)
+            {
+                <tr>
+                    <td>@rest.ShopId</td>
+                    <td><a asp-area="" asp-controller="Items" asp-action="Index" asp-route-id="@rest.ShopId">@rest.ShopName</a></td>
+                    <td>@rest.Location</td>
+                    <td>@rest.service</td>
+                    <td>@rest.cuisine</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
