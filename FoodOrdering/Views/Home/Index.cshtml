@@ -2,18 +2,42 @@
     ViewData["Title"] = "Home Page";
 }
 
+@model ShopMenuViewModel
+
 <div class="text-center">
     <h1 class="display-4">Today's Top 3 Picks</h1>
     <h2 style="margin-top:5rem; margin-bottom:3rem">Restaurants</h2>
-    <div style="align-items: center; display: flex; flex-wrap: wrap; gap: 5rem; justify-content: center;">
-        <div style="border: 2px solid black; padding: 150px; ">KFC</div>
-        <div style="border: 2px solid black; padding: 150px; ">Swiss</div>
-        <div style="border: 2px solid black; padding: 150px; ">Chillox</div>
+    <div style="align-items: center; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
+        <div style="border: 2px solid black; padding: 125px; ">@Model.Restaurants[1].ShopName</div>
+        <div style="border: 2px solid black; padding: 150px; ">@Model.Restaurants[0].ShopName</div>
+        <div style="border: 2px solid black; padding: 100px; ">@Model.Restaurants[2].ShopName</div>
     </div>
     <h2 style="margin-top:5rem; margin-bottom:3rem">Items</h2>
-    <div style="align-items: center; display: flex; flex-wrap: wrap; gap: 5rem; justify-content: center;">
-        <div style="border: 2px solid black; padding: 100px; ">Tuesday Special</div>
-        <div style="border: 2px solid black; padding: 100px; ">Red Velvet Pastry</div>
-        <div style="border: 2px solid black; padding: 100px; ">Naga Drumsticks</div>
+    <div style="align-items: center; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
+        <div>
+            <div style="border: 2px solid black; padding-top: 115px; height: 250px; width: 250px ">
+                @Model.MenuItems[5].ItemName
+            </div>
+            <div>
+                @Model.MenuItems[5].Ingredients
+            </div>
+        </div>
+        <div>
+            <div style="border: 2px solid black; padding-top: 135px; height: 300px; width: 300px">
+                @Model.MenuItems[0].ItemName
+            </div>
+            <div>
+                @Model.MenuItems[0].Ingredients
+            </div>
+        </div>
+        <div>
+            <div style="border: 2px solid black; padding-top: 90px; height: 200px; width: 200px ">
+                @Model.MenuItems[10].ItemName
+            </div>
+            <div>
+                @Model.MenuItems[10].Ingredients
+            </div>
+        </div>
+        
     </div>
 </div>

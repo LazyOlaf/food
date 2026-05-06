@@ -361,8 +361,8 @@ namespace FoodOrdering.Migrations
                             Location = "Gulshan, Dhaka",
                             ShopId = 101,
                             ShopName = "Sultan's Dine",
-                            cuisine = "Kacchi, Bangladeshi",
-                            service = "Dine-in, Takeaway, Delivery"
+                            cuisine = "Bangladeshi",
+                            service = "Restaurant"
                         },
                         new
                         {
@@ -370,8 +370,8 @@ namespace FoodOrdering.Migrations
                             Location = "Dhanmondi, Dhaka",
                             ShopId = 102,
                             ShopName = "Star Kabab & Restaurant",
-                            cuisine = "Bangladeshi, Kebab",
-                            service = "Dine-in, Takeaway, Delivery"
+                            cuisine = "Bangladeshi",
+                            service = "Restaurant"
                         },
                         new
                         {
@@ -379,8 +379,8 @@ namespace FoodOrdering.Migrations
                             Location = "Banani, Dhaka",
                             ShopId = 103,
                             ShopName = "Chillox",
-                            cuisine = "Burgers, Fast Food",
-                            service = "Dine-in, Takeaway, Delivery"
+                            cuisine = "American",
+                            service = "Fast Food"
                         },
                         new
                         {
@@ -388,8 +388,8 @@ namespace FoodOrdering.Migrations
                             Location = "Uttara, Dhaka",
                             ShopId = 104,
                             ShopName = "Khana's",
-                            cuisine = "Fast Food, Wraps",
-                            service = "Dine-in, Takeaway, Delivery"
+                            cuisine = "Fusion",
+                            service = "Fast Food"
                         },
                         new
                         {
@@ -397,8 +397,8 @@ namespace FoodOrdering.Migrations
                             Location = "Bashundhara R/A, Dhaka",
                             ShopId = 105,
                             ShopName = "Pizza Roma",
-                            cuisine = "Italian, Pizza",
-                            service = "Dine-in, Takeaway, Delivery"
+                            cuisine = "Italian",
+                            service = "Pizzaria"
                         },
                         new
                         {
@@ -406,8 +406,8 @@ namespace FoodOrdering.Migrations
                             Location = "Mirpur, Dhaka",
                             ShopId = 106,
                             ShopName = "The Green Lounge",
-                            cuisine = "Continental, Cafe",
-                            service = "Dine-in, Takeaway, Delivery"
+                            cuisine = "Multi-Cuisine",
+                            service = "Lounge"
                         });
                 });
 #pragma warning restore 612, 618

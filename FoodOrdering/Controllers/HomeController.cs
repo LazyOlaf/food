@@ -1,5 +1,7 @@
+using FoodOrdering.Data;
 using FoodOrdering.Models;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using System.Diagnostics;
 
 namespace FoodOrdering.Controllers
@@ -7,11 +9,24 @@ namespace FoodOrdering.Controllers
     [Route("home")]
     public class HomeController : Controller
     {
+
+        private readonly ApplicationDbContext _context;
+
+        public HomeController(ApplicationDbContext context)
+        {
+            _context = context;
+        }
         [HttpGet("")]
         [HttpGet("/")]
         public IActionResult Index()
         {
-            return View();
+            var vm = new ShopMenuViewModel
+            {
+                MenuItems = _context.menuItems.ToList(),
+                Restaurants = _context.restaurants.ToList()
+            };
+
+            return View(vm);
         }
 
         [HttpGet("privacy")]

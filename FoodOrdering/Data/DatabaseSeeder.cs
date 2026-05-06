@@ -8,12 +8,12 @@ namespace FoodOrdering.Data
         public static void Seed(ModelBuilder modelBuilder)
         {
             modelBuilder.Entity<Restaurants>().HasData(
-                new Restaurants { Id = 1, ShopId = 101, ShopName = "Sultan's Dine", Location = "Gulshan, Dhaka", service = "Dine-in, Takeaway, Delivery", cuisine = "Kacchi, Bangladeshi" },
-                new Restaurants { Id = 2, ShopId = 102, ShopName = "Star Kabab & Restaurant", Location = "Dhanmondi, Dhaka", service = "Dine-in, Takeaway, Delivery", cuisine = "Bangladeshi, Kebab" },
-                new Restaurants { Id = 3, ShopId = 103, ShopName = "Chillox", Location = "Banani, Dhaka", service = "Dine-in, Takeaway, Delivery", cuisine = "Burgers, Fast Food" },
-                new Restaurants { Id = 4, ShopId = 104, ShopName = "Khana's", Location = "Uttara, Dhaka", service = "Dine-in, Takeaway, Delivery", cuisine = "Fast Food, Wraps" },
-                new Restaurants { Id = 5, ShopId = 105, ShopName = "Pizza Roma", Location = "Bashundhara R/A, Dhaka", service = "Dine-in, Takeaway, Delivery", cuisine = "Italian, Pizza" },
-                new Restaurants { Id = 6, ShopId = 106, ShopName = "The Green Lounge", Location = "Mirpur, Dhaka", service = "Dine-in, Takeaway, Delivery", cuisine = "Continental, Cafe" }
+                new Restaurants { Id = 1, ShopId = 101, ShopName = "Sultan's Dine", Location = "Gulshan, Dhaka", service = "Restaurant", cuisine = "Bangladeshi" },
+                new Restaurants { Id = 2, ShopId = 102, ShopName = "Star Kabab & Restaurant", Location = "Dhanmondi, Dhaka", service = "Restaurant", cuisine = "Bangladeshi" },
+                new Restaurants { Id = 3, ShopId = 103, ShopName = "Chillox", Location = "Banani, Dhaka", service = "Fast Food", cuisine = "American" },
+                new Restaurants { Id = 4, ShopId = 104, ShopName = "Khana's", Location = "Uttara, Dhaka", service = "Fast Food", cuisine = "Fusion" },
+                new Restaurants { Id = 5, ShopId = 105, ShopName = "Pizza Roma", Location = "Bashundhara R/A, Dhaka", service = "Pizzaria", cuisine = "Italian" },
+                new Restaurants { Id = 6, ShopId = 106, ShopName = "The Green Lounge", Location = "Mirpur, Dhaka", service = "Lounge", cuisine = "Multi-Cuisine" }
             );
 
             modelBuilder.Entity<MenuItems>().HasData(

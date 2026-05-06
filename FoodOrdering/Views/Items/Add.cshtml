@@ -11,17 +11,17 @@
         padding: 1rem;">
         <form asp-action="Add" method="post" class="task-form">
             <div class="task-form-field">
-                <label asp-for="ItemId"></label>
+                <label asp-for="ItemId">Item ID</label>
                 <input asp-for="ItemId" class="form-control" placeholder="Enter item Id"" />
             </div>
 
             <div class="task-form-field">
-                <label asp-for="ShopId"></label>
+                <label asp-for="ShopId">Shop ID</label>
                 <input asp-for="ShopId" class="form-control" placeholder="Enter shop Id" />
             </div>
 
             <div class="task-form-field">
-                <label asp-for="ItemName"></label>
+                <label asp-for="ItemName">Item Name</label>
                 <input asp-for="ItemName" class="form-control" placeholder="Enter item name" />
             </div>
 
@@ -35,9 +35,9 @@
                 <input asp-for="Price" class="form-control" placeholder="Enter price" />
             </div>
 
-            <div class="task-form-actions">
-                <button class="primary-task-button" type="submit">Add Item</button>
-                <a class="secondary-task-link" asp-controller="Items" asp-action="Index">Cancel</a>
+            <div class="button gap-2 m-2">
+                <button class="primary-button" type="submit">Add Item</button>
+                <a class="secondary-button" asp-controller="Items" asp-action="Index">Cancel</a>
             </div>
         </form>
     </section>

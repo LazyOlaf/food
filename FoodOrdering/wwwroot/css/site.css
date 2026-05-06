@@ -35,3 +35,58 @@ body {
     max-width: 760px;
     padding: 1rem 0 2.5rem;
 }
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.primary-button {
+    background: #166534; 
+    border: 0;
+    border-radius: 8px;
+    color: white;
+    font-weight: 900;
+    min-height: 2.5rem;
+    padding: .65rem 2rem;
+}
+
+.secondary-button {
+    background: #f80909;
+    border: 0;
+    border-radius: 8px;
+    color: white;
+    font-weight: 800;
+    min-height: 2.5rem;
+    padding: .65rem 2rem;
+}
+
+.table-container {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+}
+
+.table-head {
+    background-color: #f8f9fa;
+    color: #495057;
+}
+
+.table-col-head {
+    padding: 12px;
+    font-weight: 600;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.table-block {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}

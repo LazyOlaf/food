@@ -1,62 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\",
+  "WorkspaceRootPath": "E:\\FoodOrdering\\food\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\richi\\source\\repos\\foodordering\\foodordering\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\richi\\source\\repos\\foodordering\\foodordering\\views\\items\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\views\\items\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\richi\\source\\repos\\foodordering\\foodordering\\views\\items\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|e:\\foodordering\\food\\foodordering\\views\\items\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\views\\items\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\richi\\source\\repos\\foodordering\\foodordering\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|e:\\foodordering\\food\\foodordering\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\richi\\source\\repos\\foodordering\\foodordering\\views\\restaurants\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\views\\restaurants\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\richi\\source\\repos\\foodordering\\foodordering\\models\\restaurants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\models\\restaurants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\richi\\source\\repos\\foodordering\\foodordering\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\richi\\source\\repos\\foodordering\\foodordering\\migrations\\20260505131330_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\migrations\\20260505131330_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\richi\\source\\repos\\foodordering\\foodordering\\controllers\\restaurantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\controllers\\restaurantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\richi\\source\\repos\\foodordering\\foodordering\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\richi\\source\\repos\\foodordering\\foodordering\\models\\menuitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\models\\menuitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\richi\\source\\repos\\foodordering\\foodordering\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\richi\\source\\repos\\foodordering\\foodordering\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\richi\\source\\repos\\foodordering\\foodordering\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|e:\\foodordering\\food\\foodordering\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -66,184 +22,46 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Add.cshtml",
-              "DocumentMoniker": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Views\\Items\\Add.cshtml",
-              "RelativeDocumentMoniker": "FoodOrdering\\Views\\Items\\Add.cshtml",
-              "ToolTip": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Views\\Items\\Add.cshtml",
-              "RelativeToolTip": "FoodOrdering\\Views\\Items\\Add.cshtml",
-              "ViewState": "AgIAABgAAAAAAAAAAAAqwCcAAABHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-05T14:34:39.46Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "FoodOrdering\\Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "FoodOrdering\\Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T14:32:46.398Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Views\\Items\\Index.cshtml",
-              "RelativeDocumentMoniker": "FoodOrdering\\Views\\Items\\Index.cshtml",
-              "ToolTip": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Views\\Items\\Index.cshtml",
-              "RelativeToolTip": "FoodOrdering\\Views\\Items\\Index.cshtml",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAAE4AAABBAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-05T14:06:41.875Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Restaurants.cs",
-              "DocumentMoniker": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Models\\Restaurants.cs",
-              "RelativeDocumentMoniker": "FoodOrdering\\Models\\Restaurants.cs",
-              "ToolTip": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Models\\Restaurants.cs",
-              "RelativeToolTip": "FoodOrdering\\Models\\Restaurants.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA7AAAAAAAAAA==",
+              "Title": "ItemsController.cs",
+              "DocumentMoniker": "E:\\FoodOrdering\\food\\FoodOrdering\\Controllers\\ItemsController.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Controllers\\ItemsController.cs",
+              "ToolTip": "E:\\FoodOrdering\\food\\FoodOrdering\\Controllers\\ItemsController.cs",
+              "RelativeToolTip": "FoodOrdering\\Controllers\\ItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T11:46:43.719Z",
+              "WhenOpened": "2026-05-06T06:46:39.257Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Views\\Restaurants\\Index.cshtml",
-              "RelativeDocumentMoniker": "FoodOrdering\\Views\\Restaurants\\Index.cshtml",
-              "ToolTip": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Views\\Restaurants\\Index.cshtml",
-              "RelativeToolTip": "FoodOrdering\\Views\\Restaurants\\Index.cshtml",
-              "ViewState": "AgIAAEIAAAAAAAAAAAAqwEoAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-05T11:40:24.639Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "20260505131330_Initial.cs",
-              "DocumentMoniker": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Migrations\\20260505131330_Initial.cs",
-              "RelativeDocumentMoniker": "FoodOrdering\\Migrations\\20260505131330_Initial.cs",
-              "ToolTip": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Migrations\\20260505131330_Initial.cs",
-              "RelativeToolTip": "FoodOrdering\\Migrations\\20260505131330_Initial.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\FoodOrdering\\food\\FoodOrdering\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\FoodOrdering\\food\\FoodOrdering\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FoodOrdering\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T13:13:31.028Z",
+              "WhenOpened": "2026-05-06T06:20:55.588Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ItemsController.cs",
-              "DocumentMoniker": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Controllers\\ItemsController.cs",
-              "RelativeDocumentMoniker": "FoodOrdering\\Controllers\\ItemsController.cs",
-              "ToolTip": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Controllers\\ItemsController.cs",
-              "RelativeToolTip": "FoodOrdering\\Controllers\\ItemsController.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAADwvzMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T13:45:13.343Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "site.css",
-              "DocumentMoniker": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\wwwroot\\css\\site.css",
-              "RelativeDocumentMoniker": "FoodOrdering\\wwwroot\\css\\site.css",
-              "ToolTip": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\wwwroot\\css\\site.css",
-              "RelativeToolTip": "FoodOrdering\\wwwroot\\css\\site.css",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAACMAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-05-05T14:53:55.282Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "MenuItems.cs",
-              "DocumentMoniker": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Models\\MenuItems.cs",
-              "RelativeDocumentMoniker": "FoodOrdering\\Models\\MenuItems.cs",
-              "ToolTip": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Models\\MenuItems.cs",
-              "RelativeToolTip": "FoodOrdering\\Models\\MenuItems.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T10:20:58.88Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "RestaurantsController.cs",
-              "DocumentMoniker": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Controllers\\RestaurantsController.cs",
-              "RelativeDocumentMoniker": "FoodOrdering\\Controllers\\RestaurantsController.cs",
-              "ToolTip": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Controllers\\RestaurantsController.cs",
-              "RelativeToolTip": "FoodOrdering\\Controllers\\RestaurantsController.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAywEsAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T11:54:38.528Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "FoodOrdering\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "FoodOrdering\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-05T11:52:37.914Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Program.cs",
-              "RelativeDocumentMoniker": "FoodOrdering\\Program.cs",
-              "ToolTip": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Program.cs",
-              "RelativeToolTip": "FoodOrdering\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T13:12:07.65Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\appsettings.json",
-              "RelativeDocumentMoniker": "FoodOrdering\\appsettings.json",
-              "ToolTip": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\appsettings.json",
-              "RelativeToolTip": "FoodOrdering\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-05T13:11:10.045Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "FoodOrdering\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\richi\\source\\repos\\FoodOrdering\\FoodOrdering\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "FoodOrdering\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
+              "DocumentMoniker": "E:\\FoodOrdering\\food\\FoodOrdering\\Views\\Items\\Index.cshtml",
+              "RelativeDocumentMoniker": "FoodOrdering\\Views\\Items\\Index.cshtml",
+              "ToolTip": "E:\\FoodOrdering\\food\\FoodOrdering\\Views\\Items\\Index.cshtml",
+              "RelativeToolTip": "FoodOrdering\\Views\\Items\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-05T09:53:32.419Z"
+              "WhenOpened": "2026-05-06T05:59:03.714Z",
+              "EditorCaption": ""
             }
           ]
         }
