@@ -432,12 +432,22 @@ th {
 thead,
 tbody,
 tfoot,
-tr,
 td,
 th {
   border-color: inherit;
   border-style: solid;
   border-width: 0;
+}
+
+tr {
+    background-color: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+tr:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background-color: #000000;
 }
 
 label {

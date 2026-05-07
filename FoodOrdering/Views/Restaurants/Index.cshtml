@@ -4,6 +4,8 @@
 
 @model List<FoodOrdering.Models.Restaurants>
 
+<h1 class="display-4 text-center pb-4">Available Restaurants</h1>
+
 <div class="table-block">
 
     <table class="table-container">
@@ -17,20 +19,15 @@
                     Shop Name 
                 </th>
 
-      
                 <th class="table-col-head">
-                   
                         Address
-                 
                 </th>
 
                 <th class="table-col-head">
-                    
                     Service
                 </th>
 
                 <th class="table-col-head">
-                    
                     Cuisine
                 </th>
             </tr>
@@ -38,12 +35,12 @@
         <tbody>
             @foreach (var rest in Model)
             {
-                <tr>
-                    <td>@rest.ShopId</td>
-                    <td><a asp-area="" asp-controller="Items" asp-action="Index" asp-route-id="@rest.ShopId">@rest.ShopName</a></td>
-                    <td>@rest.Location</td>
-                    <td>@rest.service</td>
-                    <td>@rest.cuisine</td>
+                <tr class="table-row">
+                    <td class="table-body">@rest.ShopId</td>
+                    <td class="table-body"><a style="color: black; text-decoration: none; font-weight:700" asp-area="" asp-controller="Items" asp-action="Index" asp-route-id="@rest.ShopId">@rest.ShopName   <i class="fa fa-external-link" style="font-size:x-small"></i></a></td>
+                    <td class="table-body" style="font-style:italic">@rest.Location</td>
+                    <td class="table-body">@rest.service</td>
+                    <td class="table-body">@rest.cuisine</td>
                 </tr>
             }
         </tbody>
