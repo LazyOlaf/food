@@ -2,7 +2,7 @@
     ViewData["Title"] = "Home Page";
 }
 
-@model ShopMenuViewModel
+@model CombinedViewModel
 
 <div class="text-center">
     <h1 class="display-4">Today's Top 3 Picks</h1>
@@ -38,6 +38,18 @@
                 @Model.MenuItems[10].Ingredients
             </div>
         </div>
-        
+    </div>
+    <h1 class="display-4 pt-5 pb-4">Look for food places</h1>
+    <div style="align-items: center; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
+        <div>
+            <div style="border: 2px solid black; padding-top: 10px; height: 50px; width:200px;">
+                By Item
+            </div>
+        </div>
+        <div>
+            <div style="border: 2px solid black; padding-top: 10px; height: 50px; width:200px;">
+                By Location
+            </div>
+        </div>        
     </div>
 </div>

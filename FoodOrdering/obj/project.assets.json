@@ -3476,11 +3476,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\FoodOrdering\\food\\FoodOrdering\\FoodOrdering.csproj",
+      "projectUniqueName": "E:\\food\\FoodOrdering\\FoodOrdering.csproj",
       "projectName": "FoodOrdering",
-      "projectPath": "E:\\FoodOrdering\\food\\FoodOrdering\\FoodOrdering.csproj",
+      "projectPath": "E:\\food\\FoodOrdering\\FoodOrdering.csproj",
       "packagesPath": "C:\\Users\\ahmed.faria\\.nuget\\packages\\",
-      "outputPath": "E:\\FoodOrdering\\food\\FoodOrdering\\obj\\",
+      "outputPath": "E:\\food\\FoodOrdering\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

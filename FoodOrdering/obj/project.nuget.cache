@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "DQNaP+xlnPk=",
+  "dgSpecHash": "j3J3nviU/ys=",
   "success": true,
-  "projectFilePath": "E:\\FoodOrdering\\food\\FoodOrdering\\FoodOrdering.csproj",
+  "projectFilePath": "E:\\food\\FoodOrdering\\FoodOrdering.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ahmed.faria\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\ahmed.faria\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",

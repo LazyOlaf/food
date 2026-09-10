@@ -20,7 +20,7 @@ namespace FoodOrdering.Controllers
         [HttpGet("/")]
         public IActionResult Index()
         {
-            var vm = new ShopMenuViewModel
+            var vm = new CombinedViewModel
             {
                 MenuItems = _context.menuItems.ToList(),
                 Restaurants = _context.restaurants.ToList()

@@ -4,6 +4,8 @@
 
 @model List<FoodOrdering.Models.MenuItems>
 
+<h1 class="display-4 text-center pb-4">Available Items</h1>
+
 <div class="table-block">
 
     <table class="table-container">
@@ -16,13 +18,10 @@
 
       
                 <th class="table-col-head">
-                   
                     Ingredients
-                 
                 </th>
 
                 <th class="table-col-head">
-                    
                     Price
                 </th>
             </tr>
@@ -31,9 +30,9 @@
             @foreach (var item in Model)
             {
                 <tr>
-                    <td>@item.ItemName</td>
-                    <td>@item.Ingredients</td>
-                    <td>@item.Price</td>
+                    <td class="table-body">@item.ItemName</td>
+                    <td class="table-body">@item.Ingredients</td>
+                    <td class="table-body">@item.Price</td>
                 </tr>
             }
         </tbody>
@@ -41,6 +40,6 @@
 </div>
 
 <div class="button">
-    <a class="primary-button" asp-controller="Items" asp-action="Add">Add New Item</a>
+    <a class="primary-button" asp-controller="Items" asp-action="Add" asp-route-id="@Model.FirstOrDefault()?.ShopId">Add New Item</a>
 </div>
 

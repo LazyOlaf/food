@@ -24,9 +24,13 @@ namespace FoodOrdering.Controllers
         }
 
         [HttpGet("add")]
-        public IActionResult Add()
+        public IActionResult Add(int id)
         {
-            return View();
+            var model = new MenuItems
+            {
+                ShopId = id
+            };
+            return View(model);
         }
 
         [HttpPost("add")]
